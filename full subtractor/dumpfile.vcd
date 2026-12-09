@@ -1,0 +1,62 @@
+$date
+	Wed Dec 02 09:36:29 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1s
+$end
+$scope module tb $end
+$var wire 1 ! DIFFERENCE $end
+$var wire 1 " BORROW $end
+$var reg 1 # A $end
+$var reg 1 $ B $end
+$var reg 1 % C $end
+$scope module tsb $end
+$var wire 1 # A $end
+$var wire 1 $ B $end
+$var wire 1 " BORROW $end
+$var wire 1 % C $end
+$var wire 1 ! DIFFERENCE $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+$end
+#0
+$dumpvars
+0%
+0$
+0#
+0"
+0!
+$end
+#100
+1"
+1!
+1%
+#200
+0%
+1$
+#300
+0!
+1%
+#400
+0"
+1!
+0%
+0$
+1#
+#500
+0!
+1%
+#600
+0%
+1$
+#700
+1"
+1!
+1%
+#800

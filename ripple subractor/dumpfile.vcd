@@ -1,0 +1,49 @@
+$date
+	Wed Dec 02 17:50:49 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1s
+$end
+$scope module tb $end
+$var wire 4 ! Y [3:0] $end
+$var wire 4 " C [3:0] $end
+$var reg 4 # A [3:0] $end
+$var reg 4 $ B [3:0] $end
+$var reg 1 % CIN $end
+$scope module tsb $end
+$var wire 4 & A [3:0] $end
+$var wire 4 ' B [3:0] $end
+$var wire 1 % CIN $end
+$var wire 4 ( Y [3:0] $end
+$var wire 4 ) C [3:0] $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+$end
+#0
+$dumpvars
+b1000 )
+b1100 (
+b1000 '
+b100 &
+0%
+b1000 $
+b100 #
+b1000 "
+b1100 !
+$end
+#100
+b111 "
+b111 )
+b111 !
+b111 (
+b1 $
+b1 '
+b1000 #
+b1000 &
+#200
